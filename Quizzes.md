@@ -91,3 +91,7 @@ My sister is usually cheerful but she was low yesterday because I forgot her bir
 ## Quiz 6
 
 Write an abstract (up to 200 words) about your approach on homework 2. Try to signify your work over the baseline approach. We will select the top 12 work for presentations. Create a file `quiz6.txt` under `cs329/quiz6` containing your answer.
+
+## Quiz 7
+
+Describe a mechanism or an algorithm that will change the learning rate during the training in a meaningful way.
