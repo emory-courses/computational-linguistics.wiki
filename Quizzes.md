@@ -94,4 +94,4 @@ Write an abstract (up to 200 words) about your approach on homework 2. Try to si
 
 ## Quiz 7
 
-Describe a mechanism or an algorithm that will change the learning rate during the training in a meaningful way.
+Describe a mechanism that would change the learning rate during the training in a meaningful way. Create a file `quiz7.txt` under `cs329/quiz7` containing answer.
