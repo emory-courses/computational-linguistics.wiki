@@ -26,7 +26,7 @@
 |04/04| [HW2 Presentations]() |  |
 |04/06| [Machine Learning]() | [quiz 7](Quizzes#quiz-7) |
 |04/11| [Distributional Semantics]() | [hw 4](Homework-4) |
-|04/13| [Clustering Algorithms]() | [quiz 9](Quizzes#quiz-9) |
+|04/13| [Clustering Algorithms]() | [quiz 8](Quizzes#quiz-8) |
 |04/18| [Clustering Algorithms]() |  |
 |04/25| [Computational Grammars]() |  |
 |04/20| Review Session |  |
