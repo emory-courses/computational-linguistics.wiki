@@ -2,14 +2,27 @@
 
 Given a pair of words (e.g., `king` and `male`), your task is to find the most similar pair (e.g., `queen` and `female`) using word vectors and their cosine similarities.
 
-* Download the word vectors: [`w2v.bin`](http://www.mathcs.emory.edu/%7Echoi/courses/cs329/dat/w2v.bin).
-* Modify [`w2v.py`](https://github.com/emory-courses/cs329/blob/master/src/distributional_semantics/w2v.py) such that:
- * Measure the cosine similarities between every pair of words.
- * For each pair of words, find the top-k similar pairs, where `k = 1`.
+* Login to your azure account.
+* Install `numpy`:
 
-Create a folder `hw4` and submit your code `hw4.py` and the output `hw4.txt` in the following format:
-```
-word-1 top-11 top-12 ... top-1k
-...
-word-n top-n1 top-n2 ... top-nk 
-```
+   ```
+   sudo apt-get install python-numpy
+   ```
+
+* Download the following word vectors:
+
+   ```
+   wget http://www.mathcs.emory.edu/%7Echoi/courses/cs329/dat/w2v.bin
+   ```
+
+* Create `hw4.py` by modifying [`w2v.py`](https://github.com/emory-courses/cs329/blob/master/src/distributional_semantics/w2v.py) such that:
+ * Construct a diff vector for each pair of words (e.g., `v = v1 - v2`). Do not create diff vectors from the same words (e.g., `v = v1 - v1`).
+ * For each diff vector, find the top-k similar diff vectors, where `k = 10`. All 4 words in the diff vectors must be different (e.g., `w1 : w2 = w3 : w4`, where none of the `w1`, `w2`, `w3`, and `w4` are the same).
+ * Save your results to `hw4.txt` as follows:
+
+   ```
+   word1 : word2 = word3 : word4
+   ...
+   ```
+* There are `4,824,612` combinations, which means your output file should contain `4,824,612 * 10` lines.
+* Create the `cs329/hw4` directory and submit `hw4.py`, hw4.txt`, and a report showing the top-20 most interesting analogy pairs.
