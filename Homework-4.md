@@ -24,5 +24,5 @@ Given a pair of words (e.g., `king` and `male`), your task is to find the most s
    word1 : word2 = word3 : word4
    ...
    ```
-* There are `4,824,612` combinations, which means your output file should contain `4,824,612 * 10` lines.
+* There are `4,824,612` combinations, which means your output file should contain `4,824,612 * 10` lines. You need to write less than 20 lines to complete this homework, although it will take a while to run. Please be wise and plan ahead to complete; no extension is allowed for this homework.
 * Create the `cs329/hw4` directory and submit `hw4.py`, hw4.txt`, and a report showing the top-20 most interesting analogy pairs.
