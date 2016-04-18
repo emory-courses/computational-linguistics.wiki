@@ -24,10 +24,10 @@
 |03/28| [Vector Space Models](http://www.mathcs.emory.edu/~choi/courses/cs329/slides/vector_space_models.pdf) | [hw 3](Homework-3) |
 |03/30| [Machine Learning](http://www.mathcs.emory.edu/~choi/courses/cs329/slides/machine_learning.pdf) | [quiz 6](Quizzes#quiz-6) |
 |04/04| [HW2 Presentations]() |  |
-|04/06| [Machine Learning]() | [quiz 7](Quizzes#quiz-7) |
-|04/11| [Distributional Semantics]() | [hw 4](Homework-4) |
-|04/13| [Clustering Algorithms]() | [quiz 8](Quizzes#quiz-8) |
-|04/18| [Clustering Algorithms]() |  |
+|04/06| [Machine Learning](http://www.mathcs.emory.edu/~choi/courses/cs329/slides/machine_learning.pdf) | [quiz 7](Quizzes#quiz-7) |
+|04/11| [Distributional Semantics](http://www.mathcs.emory.edu/~choi/courses/cs329/slides/distributional_semantics.pdf) | [hw 4](Homework-4) |
+|04/13| [Language Models](http://www.mathcs.emory.edu/~choi/courses/cs329/slides/language_models.pdf) |  |
+|04/18| [Language Models](http://www.mathcs.emory.edu/~choi/courses/cs329/slides/language_models.pdf) | [quiz 8](Quizzes#quiz-8) |
 |04/25| [Computational Grammars]() |  |
 |04/20| Review Session |  |
 |05/03| **Final Exam** | 3:00 - 5:30 PM |
