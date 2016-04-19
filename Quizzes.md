@@ -94,4 +94,8 @@ Write an abstract (up to 200 words) about your approach on homework 2. Try to si
 
 ## Quiz 7
 
-Describe a mechanism that would change the learning rate during the training in a meaningful way. Create a file `quiz7.txt` under `cs329/quiz7` containing answer.
+Describe a mechanism that would change the learning rate during the training in a meaningful way. Create a file `quiz7.txt` under `cs329/quiz7` containing the answer.
+
+## Quiz 8
+
+Laplace smoothing gives a way of avoiding `0` probability; however, it still gives a very small probability that does not necessarily reflect the true probability of the unseen word. Describe a way of improving Laplace s smoothing. Create a file `quiz8.txt` under `cs329/quiz8` containing the answer.
