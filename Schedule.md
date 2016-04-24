@@ -28,6 +28,6 @@
 |04/11| [Distributional Semantics](http://www.mathcs.emory.edu/~choi/courses/cs329/slides/distributional_semantics.pdf) | [hw 4](Homework-4) |
 |04/13| [Language Models](http://www.mathcs.emory.edu/~choi/courses/cs329/slides/language_models.pdf) |  |
 |04/18| [Language Models](http://www.mathcs.emory.edu/~choi/courses/cs329/slides/language_models.pdf) | [quiz 8](Quizzes#quiz-8) |
-|04/25| [Abstract Meaning Representation](http://www.mathcs.emory.edu/~choi/courses/cs329/slides/abstract_meaning_representaiton.pdf) |  |
+|04/25| [Abstract Meaning Representation](http://www.mathcs.emory.edu/~choi/courses/cs329/slides/abstract_meaning_representation.pdf) |  |
 |04/20| Review Session |  |
 |05/03| **Final Exam** | 3:00 - 5:30 PM |
